@@ -1,0 +1,50 @@
+body {
+    text-align: center;
+}
+
+form {
+    margin-top: 30px;
+}
+
+input {
+    padding: 5px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 7px;
+    border-radius: 5px;
+    background-color: rgb(130, 225, 225);
+    border: none;
+    cursor: pointer;
+}
+
+#user-img {
+    margin: 20px 0 20px 0;
+    width: 20%;
+    border-radius: 50%;
+}
+
+section {
+    width: 50%;
+    border: 2px solid black;
+    margin: 30px auto 0 auto;
+}
+
+.user-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: -15px;
+}
+
+@media screen and (max-width : 768px) {
+    section {
+        width: 90%;
+    }
+
+    .user-info {
+        gap: 15px;
+    }
+}
